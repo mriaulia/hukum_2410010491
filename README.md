@@ -77,8 +77,6 @@ Relasi antar tabel (foreign key):
 - `mutasi.barang_id` ke `barang.id`
 - `mutasi.karyawan_1_id` dan `mutasi.karyawan_2_id` ke `karyawan.id`
 
-File SQL database tidak disertakan di repositori ini. Buat database `hukum_2410010491` di phpMyAdmin, lalu impor file `.sql` miliknya.
-
 ## Cara Menjalankan
 
 1. Nyalakan **MySQL** di XAMPP (Start).
